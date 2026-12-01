@@ -1,5 +1,10 @@
 # Changelog
 
+## V0.3 (Gerber files, exported in KiCad 10.0.8, 01.12.2026)
+
+- Gerber files and ZIPs for RB10, RB14, RB18 and RB22 added: `hardware/riser-2xNN/gerber_V0.3/` and `RBNN_V0.3_gerber.zip`. The V0.1 and V0.2 files stay unchanged.
+- Changes against V0.2 are not documented here (open). Not tested on the radio (open).
+
 ## V0.2 (KiCad files generated, DRC and Gerber export pending)
 
 - Silkscreen: copyright on two lines, "Copyright 2026" and "FerienBSD aka Marcel Sauder", so it stays at least 1.4 mm high even on the narrow RB10.
